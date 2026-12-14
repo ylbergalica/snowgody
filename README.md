@@ -2,28 +2,41 @@
 
 A little snowfall for your desktop, on Mac, Windows and Linux ☃️
 
-Snow drifts down and settles on your windows, the Dock and the taskbar. Roll it into snowballs, stack them into a snowman, and hang some fairy lights while you're at it.
+Snow drifts down and settles on your windows, the Dock and the taskbar. Roll it into snowballs, stack them into a snowman, throw them at your teammates, and let Santa fly gifts across their screens.
 
 The Mac app is called **Snowgody**. The Windows and Linux versions still go by their old name, **WinterIsComing**.
 
 <!-- ![demo](docs/demo.gif) -->
 
-## 🎁 Download
+**Which part of this page is for you?**
 
-| | |
-|---|---|
-| **Mac** | [Latest Mac release](https://github.com/ylbergalica/snowgody/releases/latest) · download the `-mac-` zip, unzip, move the app to Applications, open it |
-| **Windows** (beta) | [WinterIsComing-windows-v0.1-beta.zip](https://github.com/yike-shi/WINTER_IS_COMING/releases/tag/windows-v0.1) · unzip, open `WinterIsComing.exe` |
-| **Linux** (beta) | runs from the code, see [Linux version](#-linux-version-beta) below |
+- 🎄 **You just want to play** → [Install it on your Mac](#-install-it-on-your-mac). No coding, no Terminal, nothing to install first.
+- 🤖 **You're asking Claude (or another AI assistant) to install it for you** → send it to [Installing with Claude](#-installing-with-claude).
+- 🛠️ **You want to change the code** → [For developers](#-for-developers).
 
-On the release page, grab the zip with the app's name and `mac` or `windows` in it (not the "Source code" ones).
+## 🎁 Install it on your Mac
 
-**The first time you open it**, your computer may stop it, because the app isn't signed with a paid developer account yet:
+You don't need Swift, Xcode or any developer tools. Snowgody runs on macOS 12 or newer, on any Mac.
 
-- **Mac**: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. Just once, and you're all set.
-- **Windows**: click **More info → Run anyway**.
+1. **Download** the newest version: open the [latest release](https://github.com/ylbergalica/snowgody/releases/latest) and click **Snowgody-mac-v…zip** under **Assets** (not the "Source code" ones).
+2. **Unzip** it by double-clicking it in your Downloads folder.
+3. **Drag Snowgody into your Applications folder**, and open it from there, like any other app.
+4. **The first time**, your Mac may block it, because the app isn't from the App Store: click **Done**, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
+5. **When it asks to "find devices on your local network", click Allow.** This is how teammates on the same Wi-Fi find each other for gifts and snowball fights. Without it, nobody can see you.
+6. **Follow the "Snow on the Dock" helper** that pops up, so snow lands on your Dock instead of behind it (more about this [below](#-snow-falling-behind-the-dock)).
+7. **Set your name** under **❄︎ → Team Fun → Your Name**, so your gifts say who they're from.
 
-Don't worry, the app never connects to the internet, and all of its code is right here 💙
+That's it. From now on, open Snowgody from Applications whenever you like, and look for the ❄︎ in your menu bar.
+
+**Had the old WinterIsComing app?** Quit it (❄︎ → Quit), drag it from Applications to the Trash, and install Snowgody as above.
+
+**Getting a new version** works the same way: quit Snowgody, download the latest release, and drag the new app into Applications to replace the old one.
+
+**Windows** (beta): download [WinterIsComing-windows-v0.1-beta.zip](https://github.com/yike-shi/WINTER_IS_COMING/releases/tag/windows-v0.1), unzip it and open `WinterIsComing.exe`. If Windows stops it, click **More info → Run anyway**.
+
+**Linux** (beta): see [Linux version](#-linux-version-beta) below.
+
+The app never connects to the internet. It only talks to your teammates' computers on your own network, and all of its code is right here 💙
 
 ## ✨ What you can do
 
@@ -32,15 +45,16 @@ Don't worry, the app never connects to the internet, and all of its code is righ
 - **Roll a snowball**: move your mouse sideways over the snow, no clicking needed
 - **Push it**: roll one snowball into another and give it a nudge
 - **Carry it**: hold the left mouse button on a snowball and take it anywhere
-- **Build a snowman**: stack three snowballs, and he gets a carrot nose and a red scarf ⛄
+- **Build a snowman**: stack three snowballs, and he gets a carrot nose, a scarf and a name ⛄ Click him and he'll have something to say about it
+- **Throw snowballs at a teammate**: pick them under **❄︎ → Team Fun → Throw Snowballs At**, then fling a snowball hard
 - **Hang fairy lights**: turn them on and watch them swing into place
-- **Listen to Christmas music** (Mac): an upbeat medley of Jingle Bells, Deck the Halls and We Wish You a Merry Christmas, with sleigh bells and chimes. It changes key every time through
+- **Listen to Christmas music** (Mac): an upbeat medley of Jingle Bells, Deck the Halls and We Wish You a Merry Christmas, with sleigh bells and chimes
 - **Send a gift** (Mac): pick a teammate under **❄︎ → Send a Gift To**, choose a present, the wrapping paper and a note, and Santa's sleigh flies across their screen and drops it by parachute. They click it to open it and can send a thank-you back, which Rudolph delivers. Pick **Yourself** to preview it
 - **Be a Secret Santa** (Mac): tick it when sending a gift and your name stays secret until Christmas Day, when a sleigh flies by to reveal who it was
 - **Send a sleigh message** (Mac): **❄︎ → Sleigh Message to Everyone** flies your message across every teammate's screen on a banner behind Santa's sleigh
 - **Pick a mood** (Mac): **🎄 Full Christmas** turns everything on, **☕️ Cozy & Quiet** keeps the snow and lights but drops the music and frost, and **💼 Work Mode** lets the snow just fall, with nothing piling up, no music and no snowballs from teammates (gifts still arrive). Single switches live under **❄︎ → Customize**
 
-Everything else lives in the ❄︎ menu: in the menu bar on Mac, in the system tray on Windows (click **^** if you don't see it). On Mac it's sorted into a few groups: moods at the top, then pause and snow amount, then gifts and sleigh messages, with **Team Fun**, **Play** and **Customize** for the rest.
+Everything lives in the ❄︎ menu: in the menu bar on Mac, in the system tray on Windows (click **^** if you don't see it). **❄︎ → How to Play** shows all the tricks.
 
 ## 🧰 Snow falling behind the Dock?
 
@@ -54,21 +68,92 @@ When the permission is missing, Snowgody opens a small helper at startup, and a 
 
 The helper turns green and a little confetti goes off on your Dock the moment it works. Snowgody only reads where the Dock is and how big it is.
 
-## 🛠️ Build it yourself
+## 👋 Teammates can't see you?
 
-**Mac** (needs `swiftc`; run `xcode-select --install` if you don't have it)
+If you're missing from everyone's **Throw Snowballs At** or **Send a Gift To** list:
+
+- **Open Snowgody from Applications**, not from Terminal. A copy started from Terminal stops when Terminal closes, and often can't be seen on the network.
+- **Allow the local network**: **System Settings → Privacy & Security → Local Network**, and switch on **Snowgody**.
+- **Be on the same Wi-Fi** as your teammates. Guest networks and VPNs can hide you from each other.
+- **Use the latest version** (see above). Older versions can't receive gifts.
+
+## 🤖 Installing with Claude
+
+> This section is written for Claude or another AI assistant that's installing Snowgody for someone. People can skip it.
+
+**Default to the ready-made app.** Most people asking for Snowgody just want to play. Install the release, and only build from the code if the person says they want to change the code *and* the developer tools are already there.
+
+**1. Check the computer**
+
+```sh
+sw_vers -productVersion              # needs macOS 12 or newer
+xcode-select -p 2>/dev/null && swiftc --version 2>/dev/null | head -1   # developer tools?
+```
+
+- No developer tools (the second line prints nothing): this person isn't set up as a developer. Use the release. Don't run `xcode-select --install`; it's a large download nobody needs just to play.
+- Developer tools present: still use the release, unless the person asked to work on the code. Then follow [For developers](#-for-developers).
+- Not a Mac: for Windows, point them to the Windows zip above; for Linux, follow the Linux section.
+
+**2. Install the latest release** (no Swift needed)
+
+```sh
+# Quit any running copy, including the old WinterIsComing
+osascript -e 'quit app "Snowgody"' 2>/dev/null; pkill -x Snowgody; pkill -x WinterIsComing; true
+
+# Download the newest Mac zip from the latest release and unpack it
+cd "$(mktemp -d)"
+url=$(curl -fsSL https://api.github.com/repos/ylbergalica/snowgody/releases/latest | grep -o 'https://[^"]*-mac-[^"]*\.zip' | head -1)
+curl -fsSL -o Snowgody.zip "$url"
+ditto -x -k Snowgody.zip .
+
+# Put it in Applications (replacing an older Snowgody) and open it
+rm -rf /Applications/Snowgody.app
+ditto Snowgody.app /Applications/Snowgody.app
+open /Applications/Snowgody.app
+```
+
+If `/Applications/WinterIsComing.app` exists, ask the person before removing it, then move it to the Trash rather than deleting it.
+
+**3. Check it worked**
+
+```sh
+defaults read /Applications/Snowgody.app/Contents/Info CFBundleShortVersionString   # the release's version
+pgrep -x Snowgody                                                                    # it's running
+```
+
+**4. Hand over to the person.** Some steps only they can do, because macOS asks them directly. Walk them through:
+
+1. If macOS blocks the app: **System Settings → Privacy & Security → Open Anyway**.
+2. Click **Allow** when asked to find devices on the local network.
+3. Follow the Snow on the Dock helper to switch on Snowgody under Accessibility.
+4. Set their name under **❄︎ → Team Fun → Your Name**.
+
+Don't change privacy or security settings on their behalf, and don't run the app from Terminal or with `build.sh` for everyday use: a copy started that way stops with Terminal and can't be seen by teammates.
+
+## 🔧 For developers
+
+**Mac** (needs `swiftc`: run `xcode-select --install` if `swiftc --version` doesn't work)
 
 ```sh
 git clone https://github.com/ylbergalica/snowgody.git
 cd snowgody
-zsh build.sh            # run it
-zsh make_app.sh 1.3     # or package it as dist/Snowgody.app plus a zip for a release
+zsh make_app.sh 1.3     # builds dist/Snowgody.app, plus a zip for a release
 ```
+
+Then install the app you built, just like a downloaded one:
+
+```sh
+pkill -x Snowgody; rm -rf /Applications/Snowgody.app && ditto dist/Snowgody.app /Applications/Snowgody.app && open /Applications/Snowgody.app
+```
+
+`zsh build.sh` builds and runs a quick test copy straight from Terminal. It's handy while you work on the code, but it isn't the real app: it stops when Terminal closes, and macOS gives its permissions to Terminal instead of Snowgody.
+
+Everything is in one file, `WinterIsComing.swift`. To publish a new version, run `make_app.sh` with the new version number and attach the zip to a GitHub release.
 
 **Windows** (needs the [.NET 8 SDK](https://dotnet.microsoft.com/download))
 
 ```sh
-cd WINTER_IS_COMING/windows
+cd snowgody/windows
 dotnet run -c Release
 ```
 
@@ -105,7 +190,7 @@ The Linux version was made by [@YuvrajVerma09arch](https://github.com/YuvrajVerm
 
 ## 🎨 Make it yours
 
-Every setting lives at the top of `WinterIsComing.swift` and `windows/Program.cs`: how much snow falls, how fast, how big a snowball can grow. Change a number and run it again.
+Every setting lives at the top of `WinterIsComing.swift` and `windows/Program.cs`: how much snow falls, how fast, how big a snowball can grow. Change a number, then rebuild with `make_app.sh`.
 
 ## 💙 License
 
