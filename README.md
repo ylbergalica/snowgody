@@ -12,7 +12,7 @@ The Mac app is called **Snowgody**. The Windows and Linux versions still go by t
 
 | | |
 |---|---|
-| **Mac** | [Latest Mac release](https://github.com/ylbergalica/WINTER_IS_COMING/releases/latest) · download the `-mac-` zip, unzip, move the app to Applications, open it |
+| **Mac** | [Latest Mac release](https://github.com/ylbergalica/snowgody/releases/latest) · download the `-mac-` zip, unzip, move the app to Applications, open it |
 | **Windows** (beta) | [WinterIsComing-windows-v0.1-beta.zip](https://github.com/yike-shi/WINTER_IS_COMING/releases/tag/windows-v0.1) · unzip, open `WinterIsComing.exe` |
 | **Linux** (beta) | runs from the code, see [Linux version](#-linux-version-beta) below |
 
@@ -59,8 +59,8 @@ The helper turns green and a little confetti goes off on your Dock the moment it
 **Mac** (needs `swiftc`; run `xcode-select --install` if you don't have it)
 
 ```sh
-git clone https://github.com/ylbergalica/WINTER_IS_COMING.git
-cd WINTER_IS_COMING
+git clone https://github.com/ylbergalica/snowgody.git
+cd snowgody
 zsh build.sh            # run it
 zsh make_app.sh 1.3     # or package it as dist/Snowgody.app plus a zip for a release
 ```
